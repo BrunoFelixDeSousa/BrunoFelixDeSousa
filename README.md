@@ -11,7 +11,6 @@
 <p align="center">
   <a href="#português">Português (BR)</a> ·
   <a href="#english">English</a> ·
-  <a href="#projetos-destacados--featured-projects">Projetos / Projects</a> ·
   <a href="https://linkedin.com/in/brunofelix-dev">LinkedIn</a>
 </p>
 
@@ -42,15 +41,6 @@ My professional focus is **backend software engineering**, especially in the Jav
 - Authentication, authorization and API security.
 - Event-driven systems, messaging and asynchronous processing.
 - Automated testing, observability and reliability.
-
-## Projetos destacados / Featured projects
-
-| Projeto / Project | Português | English |
-| --- | --- | --- |
-| [HydroGrow API](https://github.com/BrunoFelixDeSousa/hydrogrow-api) | Backend para gestão hidropônica em desenvolvimento, com Java, Quarkus, modelagem de domínio e multi-tenancy. | Backend for hydroponic farm management, in development, exploring Java, Quarkus, domain modeling and multi-tenancy. |
-| [Keycloak Auth Service](https://github.com/BrunoFelixDeSousa/keycloak-auth-service) | Estudo de integração de identidade com Quarkus e Keycloak, utilizando portas, adaptadores e testes automatizados. | Identity integration study with Quarkus and Keycloak, using ports, adapters and automated tests. |
-| [Feira Agropec 2025](https://github.com/BrunoFelixDeSousa/feira-agropec) | Aplicação web para um concurso de divulgação e gestão da feira agropecuária de Paragominas. | Web application built for a competition focused on the promotion and management of the agricultural fair in Paragominas. |
-| [Spec-Driven Development Guide](https://github.com/BrunoFelixDeSousa/Spec-Driven-Development-with-Agentic-Coding-Assistants) | Guia de estudo em português e templates reutilizáveis para desenvolvimento orientado por especificações. | Portuguese study guide and reusable templates for specification-driven development. |
 
 ## Tecnologias / Technologies
 
